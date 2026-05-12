@@ -1,0 +1,26 @@
+conversion_id,user_id,campaign_id,conversion_type,conversion_value_usd,conversion_timestamp,attribution_model,is_fraudulent
+CV835481,USR00597,CMP012,lead,0.0,2024-02-08 19:38:00,last_click,False
+CV567358,USR04579,CMP003,sign_up,0.0,2024-01-23 06:51:00,last_click,False
+CV986627,USR02728,CMP007,lead,0.0,2024-03-10 06:30:00,last_click,False
+CV400694,USR01736,CMP005,lead,0.0,2024-08-06 09:58:00,last_click,False
+CV450801,USR03924,CMP008,lead,0.0,2024-01-22 06:47:00,last_click,False
+CV596246,USR01676,CMP011,sign_up,0.0,2024-06-01 07:44:00,last_click,False
+CV594685,USR04523,CMP005,lead,0.0,2024-07-17 12:58:00,last_click,False
+CV700333,USR03119,CMP002,purchase,238.46,2024-02-23 10:49:00,last_click,False
+CV430402,USR02143,CMP009,purchase,186.23,2024-06-18 20:22:00,last_click,False
+CV805653,USR03847,CMP001,lead,0.0,2024-05-13 15:29:00,last_click,False
+CV106126,USR03037,CMP005,lead,0.0,2024-05-27 10:58:00,last_click,False
+CV329275,USR04609,CMP008,lead,0.0,2024-02-15 10:26:00,last_click,False
+CV478116,USR00133,CMP009,lead,0.0,2024-07-17 07:47:00,last_click,False
+CV867936,USR04745,CMP007,sign_up,0.0,2024-01-31 08:35:00,last_click,False
+CV525211,USR01249,CMP005,purchase,106.13,2024-05-24 23:26:00,last_click,False
+CV949182,USR02014,CMP011,sign_up,0.0,2024-05-14 07:24:00,last_click,False
+CV687889,USR02766,CMP011,sign_up,0.0,2024-06-29 15:35:00,last_click,False
+CV873112,USR04019,CMP002,purchase,235.81,2024-01-29 08:48:00,last_click,False
+CV368356,USR01387,CMP005,purchase,78.58,2024-06-29 23:50:00,last_click,False
+CV941667,USR04442,CMP012,lead,0.0,2024-02-12 17:31:00,last_click,False
+CV611315,USR00278,CMP008,sign_up,0.0,2024-02-20 20:03:00,last_click,False
+CV242157,USR00398,CMP008,sign_up,0.0,2024-03-14 02:52:00,last_click,False
+CV636901,USR01896,CMP012,lead,0.0,2024-02-16 00:26:00,last_click,False
+CV104193,USR00075,CMP003,lead,0.0,2024-01-22 02:45:00,last_click,False
+CV407417,USR03058,CMP003,purchase,39.62,2024-01-13 06:32:00,last_click,False
